@@ -1,0 +1,5 @@
+# VS Code extensions installed on every Mac (Python and JS/TS).
+# Per-stack extensions live in stacks/<name>/vscode-extensions.txt.
+ms-python.python        # Python (Microsoft)
+dbaeumer.vscode-eslint  # ESLint
+esbenp.prettier-vscode  # Prettier

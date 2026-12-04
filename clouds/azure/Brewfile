@@ -1,0 +1,2 @@
+# Azure CLI (az). Homebrew ships it as a cask since late 2026.
+cask "azure-cli"

@@ -1,0 +1,2 @@
+# VS Code extensions for .NET
+ms-dotnettools.csdevkit  # C# Dev Kit (Microsoft)

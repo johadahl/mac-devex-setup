@@ -1,0 +1,4 @@
+# .NET SDKs (the newest SDK comes along as a dependency; each repo's global.json picks one).
+# setup.sh also installs the Aspire CLI for this stack.
+cask "dotnet-sdk@10"
+cask "dotnet-sdk@8"

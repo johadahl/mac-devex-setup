@@ -1,0 +1,2 @@
+# VS Code extensions for Java
+vscjava.vscode-java-pack  # Extension Pack for Java (Microsoft)

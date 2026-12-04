@@ -1,0 +1,2 @@
+# AWS CLI (aws). Sign in afterwards with: aws configure sso
+brew "awscli"

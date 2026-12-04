@@ -1,0 +1,2 @@
+# Google Cloud CLI (gcloud, gsutil, bq)
+cask "gcloud-cli"

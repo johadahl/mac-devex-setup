@@ -1,0 +1,4 @@
+# Go: toolchain, language server, linter.
+brew "go"
+brew "gopls"
+brew "golangci-lint"

@@ -1,24 +1,26 @@
-# Homebrew packages for the Mac dev setup. Used by setup.sh (`brew bundle`).
+# Base packages, installed on every Mac. Per-stack packages live in stacks/<name>/Brewfile.
+# Used by setup.sh (`brew bundle`).
+
+# Skip apps that are already there (pre-installed by company device management, or from the
+# App Store), since Homebrew refuses to install over an app it didn't install itself.
+def missing?(app)
+  !File.exist?("/Applications/#{app}.app")
+end
 
 # Command-line tools
 brew "gh"          # GitHub CLI
-brew "azure-cli"   # az: Azure sign-in and resources
-brew "mas"         # Mac App Store CLI (installs Xcode below)
+brew "mas"         # Mac App Store CLI (Magnet below, and Xcode if chosen)
+brew "python"      # python3
+brew "uv"          # fast Python package/project manager (venvs, tools, Python versions)
 
 # Apps
-cask "iterm2"
-cask "docker-desktop"
-cask "postman"
-cask "visual-studio-code"   # also links the `code` command into /opt/homebrew/bin
-# Chrome is often pre-installed by company device management; only install it if missing.
-cask "google-chrome" unless File.exist?("/Applications/Google Chrome.app")
+cask "iterm2"                                             if missing?("iTerm")
+cask "visual-studio-code"                                 if missing?("Visual Studio Code") # links the `code` command
+cask "docker-desktop"                                     if missing?("Docker")
+cask "postman"                                            if missing?("Postman")
+cask "google-chrome"                                      if missing?("Google Chrome")
+cask "flycut"                                             if missing?("Flycut")             # clipboard history
+cask "bitwarden"                                          if missing?("Bitwarden")          # password manager
 
-# .NET SDKs (the newest SDK comes along as a dependency; each repo's global.json picks one)
-cask "dotnet-sdk@10"
-cask "dotnet-sdk@8"
-
-# Mac App Store apps (needs you signed in to the App Store; already-installed apps are skipped)
-mas "Xcode", id: 497799835
-mas "Flycut", id: 442160987      # clipboard history
-mas "Magnet", id: 441258766      # window snapping (paid: installs only if this Apple ID bought it)
-mas "Bitwarden", id: 1352778147  # password manager
+# Mac App Store (needs you signed in; installs only apps this Apple ID owns)
+mas "Magnet", id: 441258766  # window snapping (paid)

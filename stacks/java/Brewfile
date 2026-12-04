@@ -1,0 +1,5 @@
+# Java: Temurin JDK (current LTS), build tools, IntelliJ IDEA.
+cask "temurin@25"
+brew "maven"
+brew "gradle"
+cask "intellij-idea" if !File.exist?("/Applications/IntelliJ IDEA.app")

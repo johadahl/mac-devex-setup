@@ -22,11 +22,12 @@ zle -N recent-paths _zac_placeholder
 
 source $ZSH/oh-my-zsh.sh
 
-# Postman CLI
-export PATH="$HOME/.local/bin:$PATH"
-
-# Aspire CLI
-export PATH="$HOME/.aspire/bin:$PATH"
+# Tool folders, added only if that stack is installed:
+# ~/.local/bin (Postman CLI, uv tools), Aspire CLI, .NET global tools, Go binaries.
+for d in "$HOME/.local/bin" "$HOME/.aspire/bin" "$HOME/.dotnet/tools" "$HOME/go/bin"; do
+  [[ -d $d ]] && path=("$d" $path)
+done
+unset d
 
 # corepack: fetch the pnpm/yarn version a repo pins without asking
 export COREPACK_ENABLE_DOWNLOAD_PROMPT=0

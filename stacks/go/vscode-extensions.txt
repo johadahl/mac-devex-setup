@@ -1,0 +1,2 @@
+# VS Code extensions for Go
+golang.go  # Go (Go team at Google)
