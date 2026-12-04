@@ -1,0 +1,6 @@
+# Chrome extensions installed by setup.sh, one Web Store ID per line.
+# The ID is the last part of the extension's Chrome Web Store URL.
+nngceckbapebfimnlniiiahkandclblb  # Bitwarden
+kbfnbcaeplbcioakkpcpgfkobkghlhen  # Grammarly
+gighmmpiobklfepjocnamgkkbiglidom  # AdBlock
+hcgnaibeefpfacibeljajkgmdnogiaci  # New Tab Redirect

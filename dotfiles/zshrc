@@ -1,0 +1,32 @@
+# ~/.zshrc — Oh My Zsh with autosuggestions, autocomplete and syntax highlighting.
+# Installed by devex-setup/setup.sh.
+
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="robbyrussell"
+
+# fast-syntax-highlighting must stay last.
+plugins=(git nvm zsh-autosuggestions fast-syntax-highlighting)
+
+# nvm: load lazily (on first use of node/npm/npx/nvm or these commands) to keep startup fast.
+zstyle ':omz:plugins:nvm' lazy yes
+zstyle ':omz:plugins:nvm' lazy-cmd pnpm yarn corepack
+
+# zsh-autocomplete must load before compinit/compdef, i.e. before Oh My Zsh,
+# so it is sourced here rather than listed in plugins.
+source $ZSH/custom/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+# zsh-autocomplete defines these widgets lazily (at the first prompt); pre-declare them so
+# fast-syntax-highlighting does not print "unhandled ZLE widget" warnings on startup.
+_zac_placeholder() { : }
+zle -N menu-search _zac_placeholder
+zle -N recent-paths _zac_placeholder
+
+source $ZSH/oh-my-zsh.sh
+
+# Postman CLI
+export PATH="$HOME/.local/bin:$PATH"
+
+# Aspire CLI
+export PATH="$HOME/.aspire/bin:$PATH"
+
+# corepack: fetch the pnpm/yarn version a repo pins without asking
+export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
