@@ -1,7 +1,7 @@
 #!/bin/bash
 # First command on a wiped Mac. Installs Homebrew (which brings git), signs you in to GitHub,
 # clones this private repo and runs setup.sh. Start it with:
-#   /bin/bash -c "$(curl -fsSL <raw URL of this file>)"
+#   /bin/bash -c "$(curl -fsSL https://gist.githubusercontent.com/johadahl/69cb7648a3439764b2d1aa529f0fb2dc/raw/bootstrap.sh)"
 # Any options are passed on to setup.sh, e.g. ... -- --stacks go,java
 set -euo pipefail
 

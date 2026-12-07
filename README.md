@@ -11,8 +11,12 @@ final check that shows what's working.
 2. **Run the bootstrap** in Terminal:
 
    ```bash
-   /bin/bash -c "$(curl -fsSL <bootstrap URL>)"
+   /bin/bash -c "$(curl -fsSL https://gist.githubusercontent.com/johadahl/69cb7648a3439764b2d1aa529f0fb2dc/raw/bootstrap.sh)"
    ```
+
+   The URL is a secret gist holding a copy of `bootstrap.sh`, readable without signing in
+   (the repo is private). After changing `bootstrap.sh`, update the gist too:
+   `gh gist edit 69cb7648a3439764b2d1aa529f0fb2dc bootstrap.sh`.
 
    No URL handy? Copy this repo over (USB, AirDrop, or GitHub's "Download ZIP") and run
    `bash bootstrap.sh` from it.
