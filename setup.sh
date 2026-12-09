@@ -19,7 +19,7 @@ CHOICES_FILE="$CONF_DIR/choices"
 GIT_NAME="Johan Dahl"
 GIT_EMAIL="38153809+johadahl@users.noreply.github.com"   # GitHub noreply address
 NODE_DEFAULT=26        # current Node LTS
-NODE_EXTRA="24"        # also installed: work repos use Node 24
+NODE_EXTRA="24"        # also installed: the previous LTS, which many repos still pin
 XCODE_ID=497799835
 
 step() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }

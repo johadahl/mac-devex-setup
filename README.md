@@ -77,7 +77,7 @@ Non-interactive: `./setup.sh --stacks go,java --clouds aws,azure --no-xcode` (`n
 | Homebrew, Command Line Tools | official script | git, compilers |
 | Rosetta | `softwareupdate` | for occasional Intel-only tools |
 | Python 3, uv | Brewfile | `uv` handles venvs, tools and other Python versions |
-| nvm, Node 26 (default) and 24 | official script | 26 is the current LTS; 24 is what work repos use |
+| nvm, Node 26 (default) and 24 | official script | 26 is the current LTS; 24 is the previous LTS, which many repos still pin |
 | pnpm, yarn | corepack | the version each repo pins; Node 25+ needs corepack installed separately, which the script does |
 | GitHub CLI | Brewfile | |
 | iTerm2, VS Code (`code`), Docker Desktop, Postman, Chrome | Brewfile | skipped if the app is already there |
