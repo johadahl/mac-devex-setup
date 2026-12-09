@@ -11,6 +11,9 @@ I want a reproducible setup for my Mac: a small personal Git repo that takes a f
 ready-to-work developer environment with one command and as little babysitting as possible.
 Help me build it, tailored to my preferences. Work in this folder.
 
+A working example to borrow structure from (not its choices):
+https://github.com/johadahl/mac-devex-setup
+
 ## 1. Interview me first
 
 Before writing anything, ask me, a few questions at a time (use multiple-choice questions where
