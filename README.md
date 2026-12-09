@@ -109,6 +109,11 @@ Non-interactive: `./setup.sh --stacks go,java --clouds aws,azure --no-xcode` (`n
 To add a tool, add a line to the base `Brewfile`, a stack's or a cloud's `Brewfile`. To add a stack, create
 `stacks/<name>/Brewfile` (and optionally `vscode-extensions.txt`) and add it to the menu in `setup.sh`.
 
+## Make your own
+
+[MAKE-YOUR-OWN.md](MAKE-YOUR-OWN.md) is a prompt to paste into Claude Code. It interviews you about
+your preferences and builds a setup repo like this one, including the lessons learned here.
+
 ## Files
 
 | File | What it is |
