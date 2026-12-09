@@ -82,6 +82,7 @@ Non-interactive: `./setup.sh --stacks go,java --clouds aws,azure --no-xcode` (`n
 | GitHub CLI | Brewfile | |
 | iTerm2, VS Code (`code`), Docker Desktop, Postman, Chrome | Brewfile | skipped if the app is already there |
 | Flycut, Bitwarden | Brewfile | skipped if already there (e.g. from the App Store) |
+| Claude (desktop app), Claude Code (`claude`) | Brewfile | the app is skipped if already there; Claude Code comes from Homebrew, not npm, so it works with any Node version |
 | Magnet | App Store via `mas` | paid: installs only if your Apple ID bought it |
 | Postman CLI | official script | in `~/.local/bin` |
 | Oh My Zsh + zsh-autosuggestions, zsh-autocomplete, fast-syntax-highlighting | official script, git | |

@@ -7,7 +7,7 @@ Mac; nothing else has to be installed first.
 
 ---
 
-I want a reproducible setup for my Mac: a small Git repo that takes a freshly wiped Mac to my
+I want a reproducible setup for my Mac: a small personal Git repo that takes a freshly wiped Mac to my
 ready-to-work developer environment with one command and as little babysitting as possible.
 Help me build it, tailored to my preferences. Work in this folder.
 
@@ -25,6 +25,10 @@ it helps, and suggest sensible defaults I can just accept):
 - **Cloud CLIs:** which ones, if any (AWS, Google Cloud, Azure). A separate menu.
 - **Apps:** editor, browser, containers (Docker Desktop, OrbStack, Colima), API tools,
   password manager, clipboard and window tools, anything else. Which ones I bought in the Mac App Store.
+- **AI coding agents:** which agent harness(es) I use, as a multiple-choice question (pick any):
+  Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot CLI, Cursor, others, or none. For each,
+  whether I want the CLI, the desktop app, or both (for example the Claude desktop app plus
+  Claude Code).
 - **Browser extensions** and **editor extensions** I always want.
 - **Git:** my name and the email for commits (suggest GitHub's noreply address), and whether I
   push code from this Mac or mostly review and run things locally.
@@ -83,6 +87,11 @@ current versions, since tools change:
   bundle` fail. Guard casks in the Brewfile with a Ruby helper:
   `def missing?(app) !File.exist?("/Applications/#{app}.app") end` and
   `cask "iterm2" if missing?("iTerm")`.
+- **Install AI coding agent CLIs with Homebrew** (or their official native installer) rather
+  than `npm -g`: a global npm package lives inside one nvm Node version and disappears from
+  PATH when another version is active. Check current names with `brew search` (for example
+  the `claude` and `claude-code` casks; Codex has a `codex` formula and a `codex-app` cask).
+  Sign-in happens on first run, so leave it to me and list it in the leftovers.
 - **Homebrew downloads in parallel by default** now; no need to tune it.
 - **`mas` cannot sign in to the App Store** from the command line. Ask me to sign in to the App
   Store app at the start, only if an App Store app is missing. `mas` installs only apps that

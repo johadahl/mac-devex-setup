@@ -120,8 +120,8 @@ check() {
   cmd Python "python3 --version"; cmd uv "uv --version"
   cmd Node "node --version"; cmd pnpm "pnpm --version"; cmd yarn "yarn --version"
   cmd Docker "docker --version"; cmd "Docker engine" "docker info --format 'running {{.ServerVersion}}'"
-  cmd "VS Code (code)" "code --version"; cmd "Postman CLI" "postman --version"
-  for a in iTerm Docker Postman "Visual Studio Code" "Google Chrome" Flycut Bitwarden Magnet; do app "$a"; done
+  cmd "VS Code (code)" "code --version"; cmd "Postman CLI" "postman --version"; cmd "Claude Code" "claude --version"
+  for a in iTerm Docker Postman "Visual Studio Code" "Google Chrome" Flycut Bitwarden Claude Magnet; do app "$a"; done
   if [ -d "$HOME/.oh-my-zsh/custom/plugins/zsh-autocomplete" ]; then ok "Oh My Zsh + plugins" "installed"; else bad "Oh My Zsh + plugins" "missing"; fi
   local startup; startup="$(cd "$HOME" && TERM=xterm-256color script -q /dev/null zsh -il -c exit 2>&1 | tr -d '\r\004\010' | sed 's/\^D//g' || true)"   # `script` echoes ^D on exit
   if [ -z "$startup" ]; then ok "zsh startup" "no messages"; else bad "zsh startup" "prints: $(echo "$startup" | head -1)"; fi

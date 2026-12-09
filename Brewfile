@@ -21,6 +21,8 @@ cask "postman"                                            if missing?("Postman")
 cask "google-chrome"                                      if missing?("Google Chrome")
 cask "flycut"                                             if missing?("Flycut")             # clipboard history
 cask "bitwarden"                                          if missing?("Bitwarden")          # password manager
+cask "claude"                                             if missing?("Claude")             # Claude desktop app
+cask "claude-code"                                                                          # Claude Code CLI (`claude`), independent of Node/nvm
 
 # Mac App Store (needs you signed in; installs only apps this Apple ID owns)
 mas "Magnet", id: 441258766  # window snapping (paid)
